@@ -1,0 +1,17 @@
+lac,data,split,configuratie,anomalie,scor_anomalie
+Amara,2016-03,train,Combinate,1,0.04019109583146463
+Techirghiol,2018-04,train,Combinate,1,0.029989962754025434
+Techirghiol,2018-08,train,Combinate,1,0.005788474085508755
+Techirghiol,2020-08,test,Combinate,1,0.014876228636329536
+Amara,2016-03,train,Fara_JRC,1,0.0045503055718649765
+Techirghiol,2018-04,train,Fara_JRC,0,-0.031399591956417505
+Techirghiol,2018-08,train,Fara_JRC,0,-0.03826316252292772
+Techirghiol,2020-08,test,Fara_JRC,0,-0.009111783735974766
+Amara,2016-03,train,Fara_ERA5,1,0.02393971369552228
+Techirghiol,2018-04,train,Fara_ERA5,0,-0.06296252159510307
+Techirghiol,2018-08,train,Fara_ERA5,0,-0.06615399792983417
+Techirghiol,2020-08,test,Fara_ERA5,0,-0.02282367886447889
+Amara,2016-03,train,Fara_MODIS,1,0.02259546430324222
+Techirghiol,2018-04,train,Fara_MODIS,1,0.022575512501464945
+Techirghiol,2018-08,train,Fara_MODIS,1,0.0156510965543305
+Techirghiol,2020-08,test,Fara_MODIS,0,-0.017822513724949363
