@@ -1,0 +1,5 @@
+grup,n_observatii,n_trasaturi,n_componente_PCA,varianta_explicata_pct,k_optim,silhouette_maxim
+JRC,99,1,1,100.0,3,0.9231516983698558
+ERA5_Land,99,2,2,100.0,3,0.44082772981826723
+MODIS,99,2,2,100.0,2,0.5909025358533919
+Combinate,99,5,2,82.34080572564659,2,0.4763006249473991
